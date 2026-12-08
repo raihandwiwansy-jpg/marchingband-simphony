@@ -1,0 +1,22 @@
+{
+  "updatedAt": "Informasi jadwal menunggu pembaruan resmi",
+  "announcement": "Jadwal latihan saat ini menggunakan data contoh. Mohon konfirmasi dengan pengurus.",
+  "schedule": [
+    {
+      "day": "Sabtu",
+      "start": "14:00",
+      "end": "17:00",
+      "location": "Lokasi latihan belum tersedia",
+      "description": "Latihan terstruktur dan koordinasi penampilan.",
+      "active": true
+    },
+    {
+      "day": "Minggu",
+      "start": "08:00",
+      "end": "12:00",
+      "location": "Lokasi latihan belum tersedia",
+      "description": "Latihan ensemble dan materi repertoar.",
+      "active": true
+    }
+  ]
+}

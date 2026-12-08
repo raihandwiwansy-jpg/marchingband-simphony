@@ -1,0 +1,21 @@
+{
+  "items": [
+    {"id":"ketua-1","fullName":"","position":"Ketua","division":"Core Leadership","photo":"","biography":"","contact":"","active":false},
+    {"id":"wakil-ketua-1","fullName":"","position":"Wakil Ketua","division":"Core Leadership","photo":"","biography":"","contact":"","active":false},
+    {"id":"sekretaris-1","fullName":"","position":"Sekretaris","division":"Core Leadership","photo":"","biography":"","contact":"","active":false},
+    {"id":"bendahara-1","fullName":"","position":"Bendahara","division":"Core Leadership","photo":"","biography":"","contact":"","active":false},
+    {"id":"it-1","fullName":"","position":"Divisi IT","division":"Divisi IT","photo":"","biography":"","contact":"","active":false},
+    {"id":"it-2","fullName":"","position":"Divisi IT","division":"Divisi IT","photo":"","biography":"","contact":"","active":false},
+    {"id":"it-3","fullName":"","position":"Divisi IT","division":"Divisi IT","photo":"","biography":"","contact":"","active":false},
+    {"id":"it-4","fullName":"","position":"Divisi IT","division":"Divisi IT","photo":"","biography":"","contact":"","active":false},
+    {"id":"sdm-1","fullName":"","position":"Divisi SDM","division":"Divisi SDM","photo":"","biography":"","contact":"","active":false},
+    {"id":"sdm-2","fullName":"","position":"Divisi SDM","division":"Divisi SDM","photo":"","biography":"","contact":"","active":false},
+    {"id":"sdm-3","fullName":"","position":"Divisi SDM","division":"Divisi SDM","photo":"","biography":"","contact":"","active":false},
+    {"id":"sdm-4","fullName":"","position":"Divisi SDM","division":"Divisi SDM","photo":"","biography":"","contact":"","active":false},
+    {"id":"keamanan-1","fullName":"","position":"Divisi Keamanan","division":"Divisi Keamanan","photo":"","biography":"","contact":"","active":false},
+    {"id":"keamanan-2","fullName":"","position":"Divisi Keamanan","division":"Divisi Keamanan","photo":"","biography":"","contact":"","active":false},
+    {"id":"keamanan-3","fullName":"","position":"Divisi Keamanan","division":"Divisi Keamanan","photo":"","biography":"","contact":"","active":false},
+    {"id":"keamanan-4","fullName":"","position":"Divisi Keamanan","division":"Divisi Keamanan","photo":"","biography":"","contact":"","active":false},
+    {"id":"pelatih-1","fullName":"","position":"Pelatih","division":"Pelatih","photo":"","biography":"","contact":"","active":false}
+  ]
+}
